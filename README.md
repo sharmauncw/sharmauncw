@@ -31,13 +31,13 @@ I'm Akanksha — a Data Analytics Specialist in Institutional Research & Plannin
 
 ## 📄 Manuscripts Under Review
 
-- **From Questions to Decisions: A Practitioner Framework for AI-Supported Analytics in Institutional Research.** Submitted to Trends in Higher Education (MDPI), Special Issue “Leadership and Management in Higher Education: New Directions and Global Trends.” Manuscript ID: higheredu-4738689. Status: submitted, under review (Nov 2026).
+- **From Questions to Decisions: A Practitioner Framework for AI-Supported Analytics in Institutional Research.** Submitted to Trends in Higher Education (MDPI), Special Issue “Leadership and Management in Higher Education: New Directions and Global Trends.” Manuscript ID: higheredu-4738689. Status: under review; Academic Editor requested a revision on Dec 3, 2026.
 
 ---
 
 ## 🏆 Competitions
 
-- **Codegeist 2026** — Atlassian's global hackathon ($120,000 prize pool). Registered solo entrant; building **Outcomes Compass**, a Forge app that turns the IPEDS Outcomes Lab into a guided planning tool. Deadline: December 22, 2026.
+- **Codegeist 2026** — Atlassian's global hackathon ($120,000 prize pool). Registered solo entrant. **Outcomes Compass**, a Forge app that turns the IPEDS Outcomes Lab into a guided planning tool: build completed Nov 28, 2026; submission due December 22, 2026.
 - **TCS CodeVita Season 14** — registered (akankshasharma9292); Round 1 window confirmed Dec 11–12, 2026; attendance confirmed.
 - **Meta AI Developer Hackathon** — entered with `ask-the-control-tower`, a plain-language Q&A over the verified IPEDS Outcomes Lab fact set.
 
@@ -63,7 +63,7 @@ I'm Akanksha — a Data Analytics Specialist in Institutional Research & Plannin
 
 <img src="https://sharmauncw.github.io/assets/ai-radar-logo.png" alt="AI Radar with Akanksha" width="84">
 
-**AI production — AI Radar with Akanksha (my weekly AI explainer series):** Generative AI Video (Veo 3.1, Google Flow) · AI Avatar Design & Direction · Prompt Engineering · Video Production & Compositing (FFmpeg, Python/PIL) · Data Storytelling · Content Strategy · AI News Analysis · Audio Production · Editorial Verification · Voice & Audio Direction · Brand Identity & Logo Design · Animation & Performance Direction · Packaging & Retention Design · Trademark & Brand Protection · Intellectual Property Management
+**AI production — AI Radar with Akanksha (my weekly AI explainer series):** Generative AI Video (Veo 3.1, Google Flow) · AI Avatar Design & Direction · Prompt Engineering · Video Production & Compositing (FFmpeg, Python/PIL) · Data Storytelling · Content Strategy · AI News Analysis · Audio Production · Editorial Verification · Voice & Audio Direction · Brand Identity & Logo Design · Animation & Performance Direction · Packaging & Retention Design · Trademark & Brand Protection · Intellectual Property Management · Atlassian Forge App Development · Video Editing · Speech-to-Text Transcription
 
 ---
 
