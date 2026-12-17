@@ -25,7 +25,7 @@ I'm Akanksha — a Data Analytics Specialist in Institutional Research & Plannin
 
 🔭 **Current focus:** retention and persistence analytics, student-success risk modeling, and Power BI dashboards — through the public projects below, which use public, synthetic, or sanitized data only.
 
-🏅 **Certifications:** IBM — Operating Systems: Overview, Administration, and Security ([Verify on Coursera](https://coursera.org/verify/QIMPF1H09CY9)) · IBM — Introduction to Cybersecurity Tools and Cyberattacks V3 ([Verify on Credly](https://www.credly.com/badges/1d53cb72-a946-4a34-abd3-6b1dfbfd119e)) · IBM — Incident Response and Digital Forensics ([Verify on Credly](https://www.credly.com/badges/8b25286a-f5aa-403e-a880-358846eab664)) · IBM — Cybersecurity Breach Case Studies ([Verify on Credly](https://www.credly.com/badges/2990b776-2b34-4987-859b-91145545d767))
+🏅 **Certifications:** IBM — Operating Systems: Overview, Administration, and Security ([Verify on Coursera](https://coursera.org/verify/QIMPF1H09CY9)) · IBM — Introduction to Cybersecurity Tools and Cyberattacks V3 ([Verify on Credly](https://www.credly.com/badges/1d53cb72-a946-4a34-abd3-6b1dfbfd119e)) · IBM — Incident Response and Digital Forensics ([Verify on Credly](https://www.credly.com/badges/8b25286a-f5aa-403e-a880-358846eab664)) · IBM — Cybersecurity Breach Case Studies ([Verify on Credly](https://www.credly.com/badges/2990b776-2b34-4987-859b-91145545d767)) · SAS — 2026 SAS Hackathon Participant ([Verify on Credly](https://www.credly.com/badges/cf5501fd-aaa0-450c-a325-7d0b4b422f7c))
 
 ---
 
